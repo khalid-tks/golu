@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Happy Birthday — July 1st</title>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600&family=Lora:ital,wght@0,400;0,500;1,400&family=Nunito:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Nunito',sans-serif;background:#faf8f4;color:#4a4535;line-height:1.7;overflow-x:hidden}
+.bn{font-family:'Hind Siliguri',sans-serif}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;width:100%;z-index:100;background:rgba(250,248,244,0.92);backdrop-filter:blur(8px);border-bottom:1px solid rgba(180,165,130,0.15);padding:12px 0}
+.nav-inner{max-width:960px;margin:0 auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between}
+.nav-logo{font-family:'Lora',serif;font-size:18px;color:#7a6a45;letter-spacing:0.5px}
+.nav-links{display:flex;gap:28px;list-style:none}
+.nav-links a{text-decoration:none;color:#8a7a5a;font-size:13px;font-weight:500;letter-spacing:0.3px;transition:color 0.2s}
+.nav-links a:hover{color:#7a6a45}
+
+/* HERO */
+#hero{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:120px 24px 80px;text-align:center;position:relative;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background:radial-gradient(ellipse 80% 60% at 50% 40%,rgba(210,195,160,0.18) 0%,transparent 70%);pointer-events:none}
+.geo-deco{position:absolute;opacity:0.06;pointer-events:none}
+
+.fade-in  {animation:fadeUp 1.2s 0.0s ease both}
+.fade-in-2{animation:fadeUp 1.2s 0.3s ease both}
+.fade-in-3{animation:fadeUp 1.2s 0.6s ease both}
+.fade-in-4{animation:fadeUp 1.2s 0.9s ease both}
+@keyframes fadeUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+
+.crescent{font-size:30px;color:#b8a070;margin-bottom:16px;display:block}
+h1.hero-title{font-family:'Lora',serif;font-size:clamp(32px,6vw,64px);color:#5a4e30;font-weight:500;line-height:1.2;margin-bottom:16px}
+.hero-sub{font-size:clamp(15px,2.5vw,19px);color:#8a7a5a;font-weight:300;margin-bottom:48px;max-width:520px}
+.hero-sub .en{font-family:'Nunito',sans-serif;font-size:14px;color:#b8a070;display:block;margin-top:6px}
+
+.countdown-wrap{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-bottom:40px}
+.count-box{background:rgba(255,255,255,0.72);border:1px solid rgba(180,165,130,0.3);border-radius:16px;padding:18px 22px;min-width:84px;text-align:center;backdrop-filter:blur(4px)}
+.count-num{font-family:'Lora',serif;font-size:clamp(28px,5vw,42px);font-weight:500;color:#7a6a45;line-height:1}
+.count-label{font-size:11px;color:#a09070;letter-spacing:1px;text-transform:uppercase;margin-top:4px}
+
+.scroll-hint{color:#b8a070;font-size:13px;display:flex;align-items:center;gap:6px;justify-content:center}
+
+/* LETTER */
+#letter-wrap{max-width:780px;margin:0 auto;padding:0 24px 80px}
+.letter-card{background:#fff9f0;border-radius:24px;padding:56px 48px;border:1px solid rgba(180,165,130,0.2);position:relative;overflow:hidden}
+.letter-card::before{content:'\201C';position:absolute;top:-20px;left:20px;font-family:'Lora',serif;font-size:180px;color:rgba(180,165,130,0.1);line-height:1;pointer-events:none;user-select:none}
+.section-eyebrow{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#b8a070;margin-bottom:12px;display:flex;align-items:center;gap:8px}
+.section-eyebrow::before,.section-eyebrow::after{content:'';flex:1;height:1px;background:rgba(180,165,130,0.3)}
+.letter-date{font-size:13px;color:#a09070;margin-bottom:24px;font-style:italic}
+.letter-body{font-family:'Lora',serif;font-size:clamp(15px,2vw,17px);color:#5a4e30;line-height:1.95;font-style:italic}
+.letter-body p{margin-bottom:16px}
+.letter-sign{margin-top:32px;text-align:right;font-family:'Lora',serif;font-size:19px;color:#8a7a5a;font-style:italic}
+
+/* DUAS */
+#duas{background:linear-gradient(180deg,#faf8f4 0%,#f5f0e6 50%,#faf8f4 100%);padding:80px 0}
+.duas-inner{max-width:960px;margin:0 auto;padding:0 24px;text-align:center}
+h2.section-title{font-family:'Lora',serif;font-size:clamp(24px,4vw,38px);color:#5a4e30;margin-bottom:16px;font-weight:500}
+.section-desc{color:#8a7a5a;max-width:480px;margin:0 auto 40px;font-size:15px}
+
+.dua-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:20px}
+.dua-card{background:#fff;border:1px solid rgba(180,165,130,0.22);border-radius:20px;padding:34px 26px;text-align:center;transition:transform 0.28s ease,box-shadow 0.28s ease;position:relative;overflow:hidden}
+.dua-card:hover{transform:translateY(-5px);box-shadow:0 14px 40px rgba(120,100,60,0.09)}
+.dua-card::after{content:'';position:absolute;bottom:0;left:0;right:0;height:3px;background:linear-gradient(90deg,transparent,rgba(180,165,130,0.45),transparent)}
+.dua-icon{width:50px;height:50px;margin:0 auto 16px;background:rgba(210,195,160,0.2);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:22px}
+.dua-arabic{font-family:'Hind Siliguri',sans-serif;font-size:19px;color:#7a6a45;margin-bottom:12px;direction:rtl;line-height:1.8}
+.dua-title{font-weight:600;font-size:14px;color:#5a4e30;margin-bottom:8px;letter-spacing:0.3px}
+.dua-text{font-size:13px;color:#8a7a5a;line-height:1.75}
+
+/* GALLERY */
+#gallery{max-width:960px;margin:0 auto;padding:80px 24px}
+.gallery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:40px}
+.gallery-item{border-radius:18px;overflow:hidden;aspect-ratio:4/3;position:relative;cursor:default}
+.gallery-item:nth-child(1),.gallery-item:nth-child(4){aspect-ratio:3/4}
+.gallery-placeholder{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;transition:transform 0.35s ease}
+.gallery-item:hover .gallery-placeholder{transform:scale(1.05)}
+.gallery-caption{position:absolute;bottom:0;left:0;right:0;padding:18px 14px;background:linear-gradient(transparent,rgba(80,68,40,0.55));color:#fff;font-size:12px;letter-spacing:0.4px;opacity:0;transition:opacity 0.3s;text-align:center;font-family:'Lora',serif;font-style:italic}
+.gallery-item:hover .gallery-caption{opacity:1}
+.gallery-emoji{font-size:40px;opacity:0.45}
+.gallery-sub{font-size:10px;color:rgba(80,68,40,0.45);letter-spacing:0.8px;text-transform:uppercase}
+
+/* FOOTER */
+footer{text-align:center;padding:56px 24px;border-top:1px solid rgba(180,165,130,0.2);margin-top:20px}
+.footer-ayah{font-family:'Lora',serif;font-size:16px;color:#8a7a5a;font-style:italic;max-width:480px;margin:0 auto}
+.footer-ref{font-size:12px;color:#b0a080;margin-top:6px}
+.footer-sub{font-size:12px;color:#c0b080;margin-top:20px;letter-spacing:0.5px}
+
+/* AUDIO PLAYER */
+.audio-bar{position:fixed;bottom:20px;right:20px;z-index:200;background:rgba(255,255,255,0.94);border:1px solid rgba(180,165,130,0.3);border-radius:40px;padding:10px 18px;display:flex;align-items:center;gap:10px;backdrop-filter:blur(8px);box-shadow:0 4px 20px rgba(120,100,60,0.1)}
+.audio-btn{width:34px;height:34px;border-radius:50%;background:#c8b080;border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;color:#fff;transition:background 0.2s;flex-shrink:0}
+.audio-btn:hover{background:#b09060}
+.audio-label{font-size:12px;color:#8a7a5a;font-weight:500;white-space:nowrap}
+.nasheed-link{font-size:12px;color:#7a6a45;text-decoration:none;transition:color 0.2s;margin-left:12px}
+.nasheed-link:hover{color:#5a4e30}
+.audio-wave{display:flex;align-items:center;gap:2px;height:16px}
+.wave-bar{width:3px;border-radius:2px;background:#c8b080;animation:wave 1.2s ease-in-out infinite}
+.wave-bar:nth-child(1){height:6px;animation-delay:0s}
+.wave-bar:nth-child(2){height:13px;animation-delay:0.15s}
+.wave-bar:nth-child(3){height:8px;animation-delay:0.3s}
+.wave-bar:nth-child(4){height:14px;animation-delay:0.45s}
+.wave-bar:nth-child(5){height:6px;animation-delay:0.6s}
+@keyframes wave{0%,100%{transform:scaleY(0.4)}50%{transform:scaleY(1)}}
+.audio-wave.paused .wave-bar{animation-play-state:paused}
+
+/* REVEAL ANIMATION */
+.reveal{opacity:0;transform:translateY(30px);transition:opacity 0.75s ease,transform 0.75s ease}
+.reveal.visible{opacity:1;transform:translateY(0)}
+
+/* DIVIDER */
+.divider{max-width:120px;margin:0 auto;height:1px;background:linear-gradient(90deg,transparent,rgba(180,165,130,0.5),transparent)}
+
+/* RESPONSIVE */
+@media(max-width:640px){
+  .nav-links{display:none}
+  .letter-card{padding:36px 22px}
+  .audio-label{display:none}
+  #gallery,#letter-wrap{padding-left:16px;padding-right:16px}
+}
+@media(max-width:480px){
+  .countdown-wrap{gap:10px}
+  .count-box{padding:14px 16px;min-width:70px}
+}
+</style>
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<nav>
+  <div class="nav-inner">
+    <span class="nav-logo">☽ &nbsp;July 1st</span>
+    <ul class="nav-links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#letter-wrap">Letter</a></li>
+      <li><a href="#duas">Duas</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ═══════════════════ HERO ═══════════════════ -->
+<section id="hero">
+  <div class="hero-bg"></div>
+
+  <!-- Geometric decorations -->
+  <div class="geo-deco" style="top:8%;left:4%">
+    <svg width="130" height="130" viewBox="0 0 130 130" fill="none">
+      <polygon points="65,5 125,35 125,95 65,125 5,95 5,35" stroke="#7a6a45" stroke-width="1" fill="none"/>
+      <polygon points="65,22 108,46 108,84 65,108 22,84 22,46" stroke="#7a6a45" stroke-width="0.5" fill="none"/>
+      <circle cx="65" cy="65" r="18" stroke="#7a6a45" stroke-width="0.5" fill="none"/>
+      <circle cx="65" cy="65" r="6" stroke="#7a6a45" stroke-width="0.5" fill="none"/>
+    </svg>
+  </div>
+  <div class="geo-deco" style="bottom:12%;right:5%">
+    <svg width="100" height="100" viewBox="0 0 100 100" fill="none">
+      <rect x="12" y="12" width="76" height="76" rx="4" stroke="#7a6a45" stroke-width="0.8" fill="none" transform="rotate(45 50 50)"/>
+      <circle cx="50" cy="50" r="22" stroke="#7a6a45" stroke-width="0.5" fill="none"/>
+      <circle cx="50" cy="50" r="8" stroke="#7a6a45" stroke-width="0.5" fill="none"/>
+    </svg>
+  </div>
+  <div class="geo-deco" style="top:35%;right:3%">
+    <svg width="70" height="70" viewBox="0 0 70 70" fill="none">
+      <polygon points="35,5 65,20 65,50 35,65 5,50 5,20" stroke="#7a6a45" stroke-width="0.6" fill="none"/>
+      <circle cx="35" cy="35" r="12" stroke="#7a6a45" stroke-width="0.5" fill="none"/>
+    </svg>
+  </div>
+
+  <span class="crescent fade-in">☽</span>
+  <h1 class="hero-title fade-in-2">Happy Birthday,<br><em>My Dearest</em></h1>
+
+  <p class="hero-sub fade-in-3 bn">
+    শুভ জম্মদিন সিঁথি ! আমার সিঁথি 🌸
+    <span class="en">May every day of your life be filled with His light</span>
+  </p>
+
+  <div class="countdown-wrap fade-in-4">
+    <div class="count-box">
+      <div class="count-num" id="cd-days">00</div>
+      <div class="count-label">Days</div>
+    </div>
+    <div class="count-box">
+      <div class="count-num" id="cd-hrs">00</div>
+      <div class="count-label">Hours</div>
+    </div>
+    <div class="count-box">
+      <div class="count-num" id="cd-min">00</div>
+      <div class="count-label">Minutes</div>
+    </div>
+    <div class="count-box">
+      <div class="count-num" id="cd-sec">00</div>
+      <div class="count-label">Seconds</div>
+    </div>
+  </div>
+
+  <div class="scroll-hint fade-in-4">
+    <span>Scroll down</span>
+    <svg width="14" height="20" viewBox="0 0 14 20" fill="none">
+      <path d="M7 1v14M1 9l6 6 6-6" stroke="#b8a070" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </div>
+</section>
+
+<!-- ═══════════════════ LETTER ═══════════════════ -->
+<div id="letter-wrap" class="reveal">
+  <div class="section-eyebrow" style="max-width:700px;margin:0 auto 32px">From the heart</div>
+  <div class="letter-card">
+    <div class="letter-date">July 1st · A Day Like No Other</div>
+    <div class="letter-body">
+      <p>My dearest Sottoboti,</p>
+      <p>On this beautiful day that Allah chose to bring you into this world, I find myself pausing — truly pausing — to feel the weight of gratitude in my chest. How remarkable, that out of all the souls in this world, I was given the blessing of sharing my life with yours.</p>
+      <p>You carry such quiet strength. The kind that does not announce itself, but is felt by everyone around you. Your gentleness, your faith, your patience — these are not small things. They are everything.</p>
+      <p>I pray that this new year of your life is filled with ease where there has been hardship, with joy where there has been longing, and with barakah in every breath you take. May Allah grant you good health, a peaceful heart, and a place near Him in the hereafter.</p>
+      <p>You deserve every soft and beautiful thing in this world.</p>
+      <p>With all my love and duaa,</p>
+    </div>
+    <div class="letter-sign">— Khalid &nbsp;♡</div>
+  </div>
+</div>
+
+<div style="margin:60px auto 0;max-width:120px;height:1px;background:linear-gradient(90deg,transparent,rgba(180,165,130,0.4),transparent)"></div>
+
+<!-- ═══════════════════ DUAS ═══════════════════ -->
+<section id="duas" class="reveal">
+  <div class="duas-inner">
+    <div class="section-eyebrow" style="max-width:500px;margin:0 auto 12px">Blessings &amp; Prayers</div>
+    <h2 class="section-title">Duas for Her</h2>
+    <p class="section-desc">May these humble words rise to the heavens and return as blessings upon her — in this life and the next.</p>
+
+    <div class="dua-grid">
+      <div class="dua-card">
+        <div class="dua-icon">🤲</div>
+        <div class="dua-arabic">رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً</div>
+        <div class="dua-title">Good in This World</div>
+        <div class="dua-text">Our Lord, grant her what is good in this world and what is good in the hereafter, and protect her from the punishment of the Fire.</div>
+      </div>
+      <div class="dua-card">
+        <div class="dua-icon">🌿</div>
+        <div class="dua-arabic">اللَّهُمَّ عَافِهَا وَاعْفُ عَنْهَا</div>
+        <div class="dua-title">Health &amp; Forgiveness</div>
+        <div class="dua-text">O Allah, grant her good health and pardon her. Surround her with Your mercy and ease every difficulty she faces with grace.</div>
+      </div>
+      <div class="dua-card">
+        <div class="dua-icon">☽</div>
+        <div class="dua-arabic">اللَّهُمَّ اجْعَلْهَا مِنَ الصَّالِحِينَ</div>
+        <div class="dua-title">Righteousness &amp; Peace</div>
+        <div class="dua-text">O Allah, make her among the righteous. Fill her heart with tranquility, her home with warmth, and her life with enduring purpose.</div>
+      </div>
+      <div class="dua-card">
+        <div class="dua-icon">🌸</div>
+        <div class="dua-arabic">رَبِّ اشْرَحْ لَهَا صَدْرَهَا</div>
+        <div class="dua-title">An Expanded Heart</div>
+        <div class="dua-text">My Lord, expand her chest and ease her affairs. Remove the heaviness of worry from her and replace it with Your light and comfort.</div>
+      </div>
+      <div class="dua-card">
+        <div class="dua-icon">⭐</div>
+        <div class="dua-arabic">اللَّهُمَّ بَارِكْ لَهَا فِي عُمُرِهَا</div>
+        <div class="dua-title">Barakah in Her Years</div>
+        <div class="dua-text">O Allah, bless her in her age and her time. Let each passing year bring her closer to You and further from difficulty and grief.</div>
+      </div>
+      <div class="dua-card">
+        <div class="dua-icon">🕊️</div>
+        <div class="dua-arabic">اللَّهُمَّ اجْعَلْ قَلْبَهَا مُطْمَئِنَّاً</div>
+        <div class="dua-title">A Settled Soul</div>
+        <div class="dua-text">O Allah, make her heart at peace. Let her always find comfort in Your remembrance — for indeed in Your remembrance do hearts find rest.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ GALLERY ═══════════════════ -->
+<section id="gallery" class="reveal">
+  <div class="section-eyebrow" style="justify-content:center;margin-bottom:12px">Moments of Beauty</div>
+  <h2 class="section-title" style="text-align:center">A Quiet Gallery</h2>
+  <p style="text-align:center;color:#8a7a5a;font-size:15px;max-width:420px;margin:0 auto">Little reminders of the beauty Allah placed in this world — each one a gentle reflection of her.</p>
+
+  <!-- ✏️ TO ADD REAL PHOTOS: replace the .gallery-placeholder divs with <img src="your-photo.jpg" style="width:100%;height:100%;object-fit:cover"> -->
+  <div class="gallery-grid">
+    <div class="gallery-item" style="background:linear-gradient(135deg,#e8dfc8,#d4c9a8)">
+      <div class="gallery-placeholder">
+        <span class="gallery-emoji">🌸</span>
+        <span class="gallery-sub">Spring Blossom</span>
+      </div>
+      <div class="gallery-caption">Gentle like a flower in the morning dew</div>
+    </div>
+    <div class="gallery-item" style="background:linear-gradient(135deg,#d4e0c8,#c0d4a8)">
+      <div class="gallery-placeholder">
+        <span class="gallery-emoji">🌿</span>
+        <span class="gallery-sub">Still Garden</span>
+      </div>
+      <div class="gallery-caption">Rooted, calm, and ever-growing</div>
+    </div>
+    <div class="gallery-item" style="background:linear-gradient(135deg,#e0d0c0,#d4c0a0)">
+      <div class="gallery-placeholder">
+        <span class="gallery-emoji">✨</span>
+        <span class="gallery-sub">Golden Hour</span>
+      </div>
+      <div class="gallery-caption">Warm as the last light before evening prayer</div>
+    </div>
+    <div class="gallery-item" style="background:linear-gradient(135deg,#ccdce8,#a8c4d8)">
+      <div class="gallery-placeholder">
+        <span class="gallery-emoji">☽</span>
+        <span class="gallery-sub">Night Sky</span>
+      </div>
+      <div class="gallery-caption">Serene under the same stars we share</div>
+    </div>
+    <div class="gallery-item" style="background:linear-gradient(135deg,#e8d8d0,#d8c0b0)">
+      <div class="gallery-placeholder">
+        <span class="gallery-emoji">🌹</span>
+        <span class="gallery-sub">The Rose</span>
+      </div>
+      <div class="gallery-caption">Grace wrapped in subtle fragrance</div>
+    </div>
+    <div class="gallery-item" style="background:linear-gradient(135deg,#e4dcc8,#cfc4a0)">
+      <div class="gallery-placeholder">
+        <svg width="46" height="46" viewBox="0 0 46 46" fill="none" style="opacity:0.32">
+          <circle cx="23" cy="23" r="20" stroke="#5a4e30" stroke-width="1"/>
+          <polygon points="23,6 27,17 39,17 30,24 33,36 23,29 13,36 16,24 7,17 19,17" stroke="#5a4e30" stroke-width="0.8" fill="none"/>
+        </svg>
+        <span class="gallery-sub">Calligraphy</span>
+      </div>
+      <div class="gallery-caption">In His words, every heart finds home</div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ FOOTER ═══════════════════ -->
+<footer class="reveal">
+  <div class="divider" style="margin-bottom:40px"></div>
+  <p class="footer-ayah">"And He found you lost and guided you."</p>
+  <p class="footer-ref">— Surah Ad-Duha, 93:7</p>
+  <p class="footer-sub" style="margin-top:28px">Made with love &nbsp;·&nbsp; July 1st &nbsp;·&nbsp; <span class="bn">জন্মদিনের শুভেচ্ছা</span> 🌸</p>
+</footer>
+
+<!-- ═══════════════════ AUDIO PLAYER ═══════════════════ -->
+<!--
+  TO ADD REAL AUDIO:
+  1. Upload a nasheed .mp3 to the same folder as this file
+  2. Uncomment the <audio> tag below and set src="your-nasheed.mp3"
+  3. The play/pause button will work automatically
+-->
+<audio id="player" src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" loop crossorigin="anonymous"></audio>
+
+<div class="audio-bar">
+  <button class="audio-btn" id="audioBtn" onclick="togglePlay()" title="Play / Pause">
+    <svg id="icon-play" width="12" height="14" viewBox="0 0 12 14" fill="currentColor"><path d="M1 1l10 6L1 13V1z"/></svg>
+    <svg id="icon-pause" width="12" height="14" viewBox="0 0 12 14" fill="currentColor" style="display:none"><rect x="1" y="1" width="4" height="12" rx="1"/><rect x="7" y="1" width="4" height="12" rx="1"/></svg>
+  </button>
+  <div class="audio-wave paused" id="audioWave">
+    <div class="wave-bar"></div>
+    <div class="wave-bar"></div>
+    <div class="wave-bar"></div>
+    <div class="wave-bar"></div>
+    <div class="wave-bar"></div>
+  </div>
+  <span class="audio-label">Play Nasheed</span>
+  <a class="nasheed-link" href="https://www.youtube.com/results?search_query=nasheed" target="_blank" rel="noopener noreferrer">Open Nasheed Web Link</a>
+</div>
+
+<script>
+/* ── COUNTDOWN ── */
+function pad(n){return String(n).padStart(2,'0')}
+function updateCountdown(){
+  var now=new Date();
+  var yr=now.getFullYear();
+  var target=new Date(yr,6,1,0,0,0); // July = month 6 (0-indexed)
+  if(now>=target) target=new Date(yr+1,6,1,0,0,0);
+  var diff=target-now;
+  var d=Math.floor(diff/864e5);
+  var h=Math.floor((diff%864e5)/36e5);
+  var m=Math.floor((diff%36e5)/6e4);
+  var s=Math.floor((diff%6e4)/1e3);
+  document.getElementById('cd-days').textContent=pad(d);
+  document.getElementById('cd-hrs').textContent=pad(h);
+  document.getElementById('cd-min').textContent=pad(m);
+  document.getElementById('cd-sec').textContent=pad(s);
+}
+updateCountdown();
+setInterval(updateCountdown,1000);
+
+/* ── AUDIO PLAYER ── */
+var playing=false;
+function togglePlay(){
+  playing=!playing;
+  document.getElementById('icon-play').style.display=playing?'none':'block';
+  document.getElementById('icon-pause').style.display=playing?'block':'none';
+  var wave=document.getElementById('audioWave');
+  playing?wave.classList.remove('paused'):wave.classList.add('paused');
+  var audio=document.getElementById('player');
+  playing?audio.play():audio.pause();
+}
+
+/* ── SCROLL REVEAL ── */
+var reveals=document.querySelectorAll('.reveal');
+var observer=new IntersectionObserver(function(entries){
+  entries.forEach(function(e){
+    if(e.isIntersecting){
+      e.target.classList.add('visible');
+      observer.unobserve(e.target);
+    }
+  });
+},{threshold:0.1});
+reveals.forEach(function(el){observer.observe(el);});
+</script>
+</body>
+</html>
